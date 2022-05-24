@@ -1,3 +1,5 @@
+# HOW TO PLAN YOUR LANDSCAPE ON A BUDGET
+
 https://ibb.co/NTx8nVP
 
 Everybody knows that money doesn't grow on trees. Or does it? Research has shown that a nice landscape can boost values of your house by 10-12 percent. Therefore, investing into your landscape can make financial sense. But, just like every other investment, you'll need to make sure you do it in a manner that is within your budget. Here's how!
